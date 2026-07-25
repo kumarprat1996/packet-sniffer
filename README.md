@@ -45,6 +45,12 @@ The lab illustrates a core network-security principle: **HTTP does not provide c
 
 This implementation was developed on macOS. It does **not** use Npcap, which is a Windows packet-capture driver. Scapy uses the packet-capture facilities available on macOS instead.
 
+<img width="603" height="1311" alt="192 168 1 908000_mobilewebpage" src="https://github.com/user-attachments/assets/879728c1-3e2d-4dd1-ae51-49f7ea225da9" />
+
+<img width="1267" height="902" alt="Screenshot 2026-07-24 at 8 06 41 PM" src="https://github.com/user-attachments/assets/267e355c-57cc-4d7e-84ce-10c24abdac9c" />
+
+
+
 ## How it works
 
 ```mermaid
@@ -218,6 +224,8 @@ Enter your macOS administrator password if prompted. Password entry is not displ
 
 `$CONDA_PREFIX` points to the active Conda environment. Passing its complete Python path to `sudo` ensures that the privileged process uses the environment where Scapy is installed.
 
+
+
 ### 3. Generate test traffic
 
 Choose the test URL based on the interface being monitored:
@@ -252,12 +260,19 @@ When the sniffer starts, it displays:
 ```text
 Starting packet sniffer...
 ```
+<img width="902" height="102" alt="Screenshot 2026-07-24 at 8 08 15 PM" src="https://github.com/user-attachments/assets/7dc49c1d-325a-4569-8eea-a38d133eae79" />
+
 
 After the browser submits the login form over HTTP, the sniffer may print an HTTP request, headers, or a form body similar to:
 
 ```text
 username=lab-user&password=demo-only
 ```
+
+<img width="902" height="102" alt="Screenshot 2026-07-24 at 8 09 27 PM" src="https://github.com/user-attachments/assets/a97d7bef-c0bf-4843-91b9-3f4760b73269" />
+
+
+
 
 The exact output varies because TCP can divide application data across multiple packets. Small fragments and packets without a Scapy `Raw` layer are ignored by the current callback.
 
@@ -299,6 +314,9 @@ Routes:
 | `POST` | `/pay` | Displays a simulated payment confirmation. |
 
 This module must never be deployed publicly or used to request real information. If it is examined interactively, keep it on loopback, use invented values, and stop the server immediately after the lab.
+
+<img width="900" height="164" alt="Screenshot 2026-07-24 at 8 22 47 PM" src="https://github.com/user-attachments/assets/359f0b6b-011f-4d6f-8130-7d03408849e3" />
+
 
 ## macOS notes
 
