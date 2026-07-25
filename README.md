@@ -457,10 +457,6 @@ For real applications:
 - Disable debug mode by default.
 - Add an explicit consent screen and dummy-data validation for classroom use.
 
-## Acknowledgements
-
-This project was inspired by [MariyaSha/PacketSniffer](https://github.com/MariyaSha/PacketSniffer) and recreated for macOS using Python, Flask, and Scapy. Unlike a Windows-based setup, this version does not rely on Npcap.
-
 ## License
 
 This repository does not currently include a license file. Until a license is added, the source remains under the copyright terms that apply by default. Add a license before inviting reuse or redistribution.
